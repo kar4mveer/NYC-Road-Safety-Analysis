@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="NYC Road Safety Analysis" width="100%">
+<img src="Images/banner.png" alt="NYC Road Safety Analysis" width="100%">
 
 <br>
 
@@ -96,12 +96,12 @@ The Power BI dashboard has four pages. The images are **design mockups** drawn w
 
 <table>
 <tr>
-<td align="center"><b>1. Overview</b><br><img src="images/dash1.png" width="100%"></td>
-<td align="center"><b>2. Where</b><br><img src="images/dash2.png" width="100%"></td>
+<td align="center"><b>1. Overview</b><br><img src="Images/dash1.png" width="100%"></td>
+<td align="center"><b>2. Where</b><br><img src="Images/dash2.png" width="100%"></td>
 </tr>
 <tr>
-<td align="center"><b>3. Causes and road users</b><br><img src="images/dash3.png" width="100%"></td>
-<td align="center"><b>4. Vehicles and time</b><br><img src="images/dash4.png" width="100%"></td>
+<td align="center"><b>3. Causes and road users</b><br><img src="Images/dash3.png" width="100%"></td>
+<td align="center"><b>4. Vehicles and time</b><br><img src="Images/dash4.png" width="100%"></td>
 </tr>
 </table>
 
@@ -151,16 +151,16 @@ The Power BI dashboard has four pages. The images are **design mockups** drawn w
 ## 📁 Project structure
 
 ```
-nyc-road-safety-analysis/
+NYC-Road-Safety-Analysis/
 ├── README.md
 ├── data/                               # place the raw CSV here (not tracked)
-├── sql/
+├── SQL/
 │   └── NYC_Collision_Analysis.sql      # full pipeline: clean, validate, analyse
-├── excel/
+├── Excel/
 │   └── NYC_Collision_Tables_for_PowerBI.xlsx
-├── report/
+├── Report/
 │   └── NYC_Traffic_Safety_Report.docx  # report for the Mayor's Office
-└── images/
+└── Images/
     ├── banner.png
     ├── dash1.png ... dash4.png         # dashboard mockups
     └── chart_1.png ... chart_7.png     # charts used in the report
@@ -247,7 +247,7 @@ The original borough column is never overwritten, and each row is labelled `REPO
    ```sql
    SELECT COUNT(*) FROM dbo.NYCMotorCollision;   -- expect 2,206,393
    ```
-6. Open `sql/NYC_Collision_Analysis.sql` and run **Part 1** (preparation) once. It takes a few minutes.
+6. Open `SQL/NYC_Collision_Analysis.sql` and run **Part 1** (preparation) once. It takes a few minutes.
 7. Run the validation queries in Part 2, then any analysis query in Parts 3 to 6.
 8. For Power BI, connect to SQL Server and import the view `dbo.vw_crashes_powerbi`, plus the sheets from the Excel workbook.
 
