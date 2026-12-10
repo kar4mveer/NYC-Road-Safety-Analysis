@@ -12,7 +12,7 @@
 
 **What do 2 million crash records say about road safety in New York City?**
 
-[Key findings](#-key-findings) · [Dashboard](#-dashboard-design) · [Dataset](#-dataset) · [Method](#-methodology) · [Reproduce](#-how-to-reproduce) · [Recommendations](#-recommendations)
+[Key findings](#-key-findings) · [Dashboard](#dashboard-design) · [Dataset](#dataset) · [Method](#methodology) · [Reproduce](#-how-to-reproduce) · [Recommendations](#-recommendations)
 
 </div>
 
@@ -90,6 +90,8 @@ The project answers four questions:
 
 ---
 
+<a id="dashboard-design"></a>
+
 ## 🖥️ Dashboard design
 
 The Power BI dashboard has four pages. The images are **design mockups** drawn with the real results. The `.pbix` file is not included yet.
@@ -106,6 +108,8 @@ The Power BI dashboard has four pages. The images are **design mockups** drawn w
 </table>
 
 ---
+
+<a id="dataset"></a>
 
 ## 🗂️ Dataset
 
@@ -167,6 +171,8 @@ NYC-Road-Safety-Analysis/
 ```
 
 ---
+
+<a id="methodology"></a>
 
 ## ⚙️ Methodology
 
