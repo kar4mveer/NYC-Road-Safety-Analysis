@@ -120,7 +120,7 @@ The Power BI dashboard has four pages. The images are **design mockups** drawn w
 | **Period** | July 2012 to 15 September 2025 (analysis uses full years 2013–2024) |
 | **Contains** | date and time, borough, ZIP, coordinates, streets, people injured and killed (pedestrians, cyclists, motorists), up to 5 contributing factors and 5 vehicle types |
 
-> The raw CSV is **not included** in this repository because of its size. Download it from NYC Open Data and place it in `data/`.
+> The raw CSV is **not included** in this repository because of its size. Download it from NYC Open Data and place it in `Data/`.
 
 <details>
 <summary><b>🔍 Data quality issues found (click to expand)</b></summary>
@@ -157,7 +157,7 @@ The Power BI dashboard has four pages. The images are **design mockups** drawn w
 ```
 NYC-Road-Safety-Analysis/
 ├── README.md
-├── data/                               # place the raw CSV here (not tracked)
+├── Data/                               # place the raw CSV here (not tracked)
 ├── SQL/
 │   └── NYC_Collision_Analysis.sql      # full pipeline: clean, validate, analyse
 ├── Excel/
@@ -245,7 +245,7 @@ The original borough column is never overwritten, and each row is labelled `REPO
 
 ## 🚀 How to reproduce
 
-1. Download the CSV from NYC Open Data into `data/`.
+1. Download the CSV from NYC Open Data into `Data/`.
 2. In SSMS, create a database, for example `NYCMotorCollision`.
 3. Right-click the database, choose **Tasks → Import Flat File**, select the CSV, and name the table `NYCMotorCollision`.
 4. On the *Modify Columns* page, set **every column to `nvarchar(255)`** and tick **Allow Nulls** for all.
